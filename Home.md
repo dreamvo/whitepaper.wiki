@@ -1,4 +1,6 @@
-Welcome to the documentation wiki!
+<p align="center"><img src="https://raw.githubusercontent.com/Dreamvo/documentation/master/images/tmp_logo.png"></p>
+
+Welcome to the Dreamvo documentation wiki!
 
 ### Sommary
 
